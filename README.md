@@ -9,12 +9,12 @@
   <h2>About Me</h2>
 
   <p>
-    I’m <strong>EynaExp</strong>, a red team operator who builds security tools and automation frameworks.<br />
-    I built <strong>ThreatNexus</strong> to track CVEs and <strong>MiMiNi-EDR</strong> to monitor Windows endpoints from kernel mode.
+    I’m <strong>EynaExp</strong>, a red team operator and systems programmer.<br />
+    I study <strong>Windows internals</strong> and how endpoint security tools detect suspicious behavior.
   </p>
   <p>
-    I also connect AI assistants to MeshCentral for device management.<br />
-    For my parking system, I used YOLOv8 to recognize Iranian license plates.
+    I use Python and PowerShell to automate repetitive security work.<br />
+    I also work with <strong>AI agents</strong> for log analysis and <strong>computer vision</strong> for object detection.
   </p>
 
   <h2>What I Build</h2>
@@ -32,14 +32,14 @@
 
   <table>
     <thead>
-      <tr><th align="left">Area</th><th align="left">What I work with</th></tr>
+      <tr><th align="left">Field</th><th align="left">Skills &amp; Tools</th></tr>
     </thead>
     <tbody>
-      <tr><td><strong>Systems</strong></td><td>C, C++, Assembly, Windows drivers, PowerShell</td></tr>
-      <tr><td><strong>Security</strong></td><td>Threat intelligence, CVE management, endpoint detection and response</td></tr>
-      <tr><td><strong>AI &amp; Automation</strong></td><td>Python, LLM integrations, MCP servers, MeshCentral</td></tr>
-      <tr><td><strong>Computer Vision</strong></td><td>YOLOv8, WebAssembly, TypeScript, Next.js</td></tr>
-      <tr><td><strong>Networking &amp; Cloud</strong></td><td>gVisor, TUN interfaces, Docker, Azure, AWS</td></tr>
+      <tr><td><strong>Cybersecurity</strong></td><td>Red team operations, threat intelligence, endpoint detection and response</td></tr>
+      <tr><td><strong>Systems Programming</strong></td><td>Windows kernel drivers, device I/O, C, C++, Assembly</td></tr>
+      <tr><td><strong>Automation</strong></td><td>Python, PowerShell, JavaScript, TypeScript, CI/CD</td></tr>
+      <tr><td><strong>AI &amp; Machine Learning</strong></td><td>LLM integration, MCP servers, AI agents, object detection</td></tr>
+      <tr><td><strong>Networks &amp; Infrastructure</strong></td><td>Network tunneling, device management, Docker, Azure, AWS</td></tr>
     </tbody>
   </table>
 
