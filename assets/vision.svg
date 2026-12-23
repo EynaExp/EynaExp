@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 92" width="404" height="92" role="img" aria-labelledby="title">
+  <title id="title">Computer Vision — Parking-Detection</title>
+  <style>@media (max-width: 260px) {
+    g { display: none }
+    text { transform: translateX(-72px); font-size: 31px }
+    text + text { transform: translate(-73px, 6px); font-size: 24px }
+  }</style>
+  <rect x="1" y="1" width="402" height="90" rx="13" fill="#fff" stroke="#ffdfc5" stroke-width="2"/>
+  <g fill="none" stroke="#ed590b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 36V26H35M57 26H67V36M25 56V66H35M57 66H67V56M27 46Q46 23 65 46 46 69 27 46Z"/>
+    <circle cx="46" cy="46" r="5"/>
+  </g>
+  <text x="88" y="42" font-family="'DejaVu Sans',sans-serif" font-size="24" font-weight="bold" fill="#382116">Computer Vision</text>
+  <text x="89" y="69" font-family="'DejaVu Sans Mono',monospace" font-size="18" fill="#ae4106">Parking-Detection</text>
+</svg>
