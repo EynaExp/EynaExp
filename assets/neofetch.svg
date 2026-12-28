@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 200" width="450" height="200" role="img" aria-labelledby="title">
+  <title id="title">eynaexp@github — neofetch output</title>
+  <rect x="1" y="1" width="448" height="198" rx="12" fill="#120f20" stroke="#352c5c" stroke-width="1.5"/>
+  <g font-family="'DejaVu Sans Mono','SFMono-Regular',Menlo,Consolas,monospace">
+    <text x="20" y="32" font-size="14.5"><tspan fill="#bfaeff" font-weight="bold">eynaexp</tspan><tspan fill="#6f6a8f">@</tspan><tspan fill="#f0eaf9" font-weight="bold">github</tspan></text>
+    <text x="20" y="50" font-size="14" fill="#6f6799">--------------</text>
+
+    <text x="20" y="76" font-size="14"><tspan fill="#a995f8" font-weight="bold">OS: </tspan><tspan fill="#d9d3ea">red team operator · systems programmer</tspan></text>
+    <text x="20" y="98" font-size="14"><tspan fill="#a995f8" font-weight="bold">Kernel: </tspan><tspan fill="#d9d3ea">windows internals · reverse engineering</tspan></text>
+    <text x="20" y="120" font-size="14"><tspan fill="#a995f8" font-weight="bold">Shell: </tspan><tspan fill="#d9d3ea">ai agents · automation · computer vision</tspan></text>
+    <text x="20" y="142" font-size="14"><tspan fill="#a995f8" font-weight="bold">Uptime: </tspan><tspan fill="#d9d3ea">currently building REVA</tspan></text>
+
+    <g>
+      <circle cx="26" cy="166" r="5" fill="#5b4bb0"/>
+      <circle cx="46" cy="166" r="5" fill="#7c68e8"/>
+      <circle cx="66" cy="166" r="5" fill="#a995f8"/>
+      <circle cx="86" cy="166" r="5" fill="#c9b8ff"/>
+      <circle cx="106" cy="166" r="5" fill="#e6dcff"/>
+      <circle cx="126" cy="166" r="5" fill="#f4effa"/>
+      <circle cx="26" cy="184" r="5" fill="#8f7bf0"/>
+      <circle cx="46" cy="184" r="5" fill="#b9a8ff"/>
+      <circle cx="66" cy="184" r="5" fill="#e8b7c8"/>
+      <circle cx="86" cy="184" r="5" fill="#8f90ac"/>
+      <circle cx="106" cy="184" r="5" fill="#d9cce8"/>
+      <circle cx="126" cy="184" r="5" fill="#5a5c78"/>
+    </g>
+  </g>
+</svg>

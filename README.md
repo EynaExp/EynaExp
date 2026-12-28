@@ -5,16 +5,7 @@
 </p>
 
 <p>
-<img align="left" width="300" src="assets/profile.jpg" alt="EynaExp" />
-
-```text
-eynaexp@github
---------------
-red team operator · systems programmer
-windows internals · reverse engineering
-ai agents · automation · computer vision
-currently building REVA
-```
+  <img align="left" width="300" src="assets/profile.jpg" alt="EynaExp" />&nbsp;&nbsp;&nbsp;&nbsp;<img src="assets/neofetch.svg" width="450" alt="eynaexp@github — neofetch output" />
 </p>
 
 <br clear="left" />
