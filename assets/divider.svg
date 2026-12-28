@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 26" width="816" height="26" role="img" aria-label="Decorative divider">
+  <defs>
+    <linearGradient id="dl" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="816" y2="0">
+      <stop offset="0" stop-color="#8b76f5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#b9a8ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#8b76f5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="dl2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="816" y2="0">
+      <stop offset="0" stop-color="#8b76f5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#d9ccff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#8b76f5" stop-opacity="0"/>
+    </linearGradient>
+    <path id="dia" d="M0-6 6 0 0 6-6 0Z"/>
+  </defs>
+  <style>
+    .tw { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw {
+      0%, 100% { opacity: .45; transform: scale(.8); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    .flow { stroke-dasharray: 26 10; animation: flow 4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -72; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <line x1="40" y1="13" x2="378" y2="13" stroke="url(#dl)" stroke-width="1.5"/>
+  <line x1="438" y1="13" x2="776" y2="13" stroke="url(#dl)" stroke-width="1.5"/>
+  <line class="flow" x1="250" y1="13" x2="378" y2="13" stroke="url(#dl2)" stroke-width="1.5" opacity=".8"/>
+  <line class="flow" x1="438" y1="13" x2="566" y2="13" stroke="url(#dl2)" stroke-width="1.5" opacity=".8" style="animation-delay:-2s"/>
+  <g transform="translate(398 13)"><use href="#dia" fill="#bfaeff" opacity=".8"/></g>
+  <g transform="translate(408 13)"><use href="#dia" fill="#e4dcff" class="tw"/></g>
+  <g transform="translate(388 13)"><use href="#dia" fill="#8b76f5" opacity=".6"/></g>
+</svg>

@@ -1,10 +1,12 @@
 <div align="center">
-  <img src="assets/eyna.svg" width="99%" alt="EynaExp — Cybersecurity · AI · Automation" />
+  <img src="assets/eyna.svg" width="100%" alt="EynaExp — Cybersecurity · AI · Automation" />
 
   <p>
     <em>“Hide in the darkness, but do not remain there. Read the light, control the shadow.”</em><br />
     <span lang="ja">「闇に隠れ、されど闇にとどまらず。光を読んで、影を操れ。」</span>
   </p>
+
+  <img src="assets/roles.svg" width="400" alt="red team operator · systems programmer · reverse engineer · AI &amp; automation builder" />
 
   <h2>About Me</h2>
 
@@ -16,6 +18,21 @@
     I use Python and PowerShell to automate repetitive security work.<br />
     I also work with <strong>AI agents</strong> for log analysis and <strong>computer vision</strong> for object detection.
   </p>
+
+  <h2>Featured Project</h2>
+
+  <a href="https://github.com/EynaExp/reva">
+    <img src="assets/reva.svg" width="100%" alt="REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file sandbox and an MCP toolchain." />
+  </a>
+
+  <p>
+    <a href="https://github.com/EynaExp/reva/stargazers"><img src="https://img.shields.io/github/stars/EynaExp/reva?style=for-the-badge&amp;label=STARS&amp;labelColor=1a1433&amp;color=7c68e8" alt="REVA stars" /></a>
+    <a href="https://github.com/EynaExp/reva/forks"><img src="https://img.shields.io/github/forks/EynaExp/reva?style=for-the-badge&amp;label=FORKS&amp;labelColor=1a1433&amp;color=7c68e8" alt="REVA forks" /></a>
+    <a href="https://github.com/EynaExp/reva"><img src="https://img.shields.io/badge/LANGUAGE-JavaScript-7c68e8?style=for-the-badge&amp;labelColor=1a1433" alt="REVA language: JavaScript" /></a>
+    <a href="https://github.com/EynaExp/reva/blob/main/LICENSE"><img src="https://img.shields.io/github/license/EynaExp/reva?style=for-the-badge&amp;label=LICENSE&amp;labelColor=1a1433&amp;color=7c68e8" alt="REVA license" /></a>
+  </p>
+
+  <img src="assets/divider.svg" width="100%" alt="" />
 
   <h2>What I Build</h2>
 
@@ -42,6 +59,8 @@
       <tr><td><strong>Networks &amp; Infrastructure</strong></td><td>Network tunneling, device management, Docker, Azure, AWS</td></tr>
     </tbody>
   </table>
+
+  <img src="assets/divider.svg" width="100%" alt="" />
 
   <p><em>Know the law, stay ethical, hack with permission.</em></p>
 </div>
