@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 38" width="300" height="38" role="img" aria-label="reverse anything.">
+  <defs>
+    <clipPath id="clip">
+      <rect id="reveal" x="52" y="0" width="0" height="38"/>
+    </clipPath>
+  </defs>
+  <style>
+    #reveal {
+      animation: reveal 8s steps(17, end) infinite;
+    }
+    @keyframes reveal {
+      0% { width: 0; }
+      20% { width: 195px; }
+      72.5% { width: 195px; }
+      92.5% { width: 0; }
+      100% { width: 0; }
+    }
+    .caret {
+      animation: caret 8s steps(17, end) infinite, blink 1s steps(1) infinite;
+    }
+    @keyframes caret {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(195px); }
+      72.5% { transform: translateX(195px); }
+      92.5% { transform: translateX(0); }
+      100% { transform: translateX(0); }
+    }
+    @keyframes blink {
+      0%, 55% { opacity: 1; }
+      56%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #reveal { animation: none; width: 195px; }
+      .caret { animation: none; transform: translateX(195px); }
+    }
+  </style>
+  <g clip-path="url(#clip)">
+    <text x="52" y="26" font-family="'DejaVu Sans Mono','SFMono-Regular',Consolas,monospace" font-size="19" fill="#9784f3">reverse anything.</text>
+  </g>
+  <rect class="caret" x="52" y="9" width="2.5" height="20" rx="1" fill="#9784f3"/>
+</svg>
